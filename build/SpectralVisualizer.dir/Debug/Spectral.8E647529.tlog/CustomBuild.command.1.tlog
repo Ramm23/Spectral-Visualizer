@@ -1,0 +1,10 @@
+^C:\USERS\ROMEL\DOCUMENTS\GITHUB\SPECTRAL-VISUALIZER\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/romel/Documents/GitHub/Spectral-Visualizer -BC:/Users/romel/Documents/GitHub/Spectral-Visualizer/build --check-stamp-file C:/Users/romel/Documents/GitHub/Spectral-Visualizer/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

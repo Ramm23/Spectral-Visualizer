@@ -1,0 +1,3 @@
+C:/Users/romel/Documents/GitHub/Spectral-Visualizer/build/CMakeFiles/SpectralVisualizer.dir
+C:/Users/romel/Documents/GitHub/Spectral-Visualizer/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/romel/Documents/GitHub/Spectral-Visualizer/build/CMakeFiles/ZERO_CHECK.dir

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\romel\Documents\GitHub\Spectral-Visualizer\build\CMakeFiles\580e40782540270e3b2dfa01fbba39e6\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{7F12FB6F-E548-360A-A344-711DFDEB7264}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

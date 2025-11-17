@@ -1,0 +1,10 @@
+^C:\USERS\ROMEL\DOCUMENTS\GITHUB\SPECTRAL-VISUALIZER\BUILD\CMAKEFILES\580E40782540270E3B2DFA01FBBA39E6\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/romel/Documents/GitHub/Spectral-Visualizer -BC:/Users/romel/Documents/GitHub/Spectral-Visualizer/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/romel/Documents/GitHub/Spectral-Visualizer/build/SpectralVisualizer.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
